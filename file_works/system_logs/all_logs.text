@@ -1,0 +1,10 @@
+[2025-02-10 10:30:33]ERROR disk read failure
+[2025-02-10 11:30:33]WARNING CPU load high
+[2025-02-10 12:30:33]ERROR failed to connect to database
+[2025-02-10 13:30:33]INFO system rebooted
+[2025-02-10 14:30:33]INFO backup process started
+[2025-02-10 15:30:33]WARNING memory usage above85%
+[2025-02-10 16:30:33]INFO backup completed successfully
+[2025-02-10 17:30:33]ERROR authentication timeout
+[2025-02-10 18:30:33]WARNING unsual network activity detected
+

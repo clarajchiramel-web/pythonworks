@@ -1,0 +1,1 @@
+print("good morning am clairin j chiramel from thrissur i completed ba criminology and police science")
